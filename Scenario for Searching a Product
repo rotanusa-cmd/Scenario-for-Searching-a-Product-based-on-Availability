@@ -1,0 +1,10 @@
+Scenario: Search Products by Availability
+    When I visit the "Home Page"
+    And I select "Available" from the "Availability" dropdown
+    And I press the "Search" button
+    Then I should see the message "Success"
+    And I should see a list of available products displayed
+    And I should see "Coffee Maker" in the results
+    And I should see "Vacuum Cleaner" in the results
+    And I should not see "Out of Stock - Blender" in the results
+    And every product shown should have "True" in the "Available" fie
